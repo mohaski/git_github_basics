@@ -1,0 +1,3 @@
+def listpeopleowed():
+    print("hello")
+    
